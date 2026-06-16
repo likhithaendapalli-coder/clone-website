@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone - Stream TV Shows & Movies</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="netflix-navbar">
+        <div class="nav-left-aside">
+            <a href="#" class="brand-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix Main Logo">
+            </a>
+            <ul class="nav-primary-links">
+                <li class="active-link"><a href="#">Home</a></li>
+                <li><a href="#">TV Shows</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">New & Popular</a></li>
+                <li><a href="#">My List</a></li>
+            </ul>
+        </div>
+        <div class="nav-right-aside">
+            <button class="nav-search-trigger" aria-label="Search Catalog"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <span class="kids-profile-tag">Children</span>
+            <button class="nav-bell-trigger" aria-label="Notifications"><i class="fa-solid fa-bell"></i></button>
+            <div class="user-avatar-wrapper">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png" alt="User Primary Profile Profile">
+                <i class="fa-solid fa-caret-down dynamic-caret"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="billboard-container">
+        <img class="billboard-backdrop" src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1600&q=80" alt="Featured Title Backdrop Banner">
+        <div class="billboard-vignette"></div>
+        <div class="billboard-bottom-vignette"></div>
+        
+        <div class="billboard-meta-content">
+            <h1 class="billboard-title-logo">STRANGER THRILLS</h1>
+            <div class="billboard-badge-row">
+                <span class="top-10-badge"><i class="fa-solid fa-bookmark"></i> TOP 10</span>
+                <span class="trending-text-highlight">#1 in TV Shows Today</span>
+            </div>
+            <p class="billboard-description">
+                When a young boy vanishes from a small town, a fracturing community uncovers secret government experiments, terrifying supernatural forces, and one strange little girl.
+            </p>
+            <div class="billboard-action-links">
+                <button class="b-btn b-btn-white"><i class="fa-solid fa-play"></i> Play</button>
+                <button class="b-btn b-btn-gray"><i class="fa-solid fa-circle-info"></i> More Info</button>
+            </div>
+        </div>
+        
+        <div class="billboard-right-labels">
+            <button class="billboard-audio-toggle" aria-label="Mute/Unmute Audio"><i class="fa-solid fa-volume-xmark"></i></button>
+            <span class="billboard-maturity-indicator">16+</span>
+        </div>
+    </header>
+
+    <main class="browse-catalog-wrapper">
+        
+        <section class="catalog-row">
+            <h2 class="row-header-title">Popular on Netflix</h2>
+            <div class="row-slider-viewport">
+                <button class="slider-control slider-left-ctrl" aria-label="Scroll Left"><i class="fa-solid fa-chevron-left"></i></button>
+                
+                <div class="slider-shelf-track">
+                    <div class="movie-card-shell">
+                        <img class="card-thumbnail" src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=400&q=80" alt="Title Graphic">
+                        <div class="card-expanded-drawer">
+                            <div class="drawer-action-row">
+                                <div class="drawer-actions-left">
+                                    <button class="act-btn btn-play-fill"><i class="fa-solid fa-play"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-plus"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-thumbs-up"></i></button>
+                                </div>
+                                <button class="act-btn drawer-chevron-more"><i class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="drawer-metadata-block">
+                                <div class="meta-tag-line"><span class="match-percentage">98% Match</span><span class="maturity-tag">16+</span><span class="duration-counter">4 Seasons</span><span class="video-spec-badge">HD</span></div>
+                                <div class="genre-bullet-line">Ominous &bull; Sci-Fi &bull; Teen Drama</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card-shell">
+                        <img class="card-thumbnail" src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=400&q=80" alt="Title Graphic">
+                        <div class="card-expanded-drawer">
+                            <div class="drawer-action-row">
+                                <div class="drawer-actions-left">
+                                    <button class="act-btn btn-play-fill"><i class="fa-solid fa-play"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-plus"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-thumbs-up"></i></button>
+                                </div>
+                                <button class="act-btn drawer-chevron-more"><i class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="drawer-metadata-block">
+                                <div class="meta-tag-line"><span class="match-percentage">95% Match</span><span class="maturity-tag">18+</span><span class="duration-counter">2h 14m</span><span class="video-spec-badge">4K</span></div>
+                                <div class="genre-bullet-line">Cyberpunk &bull; Mind-bending &bull; Action</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card-shell">
+                        <img class="card-thumbnail" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=400&q=80" alt="Title Graphic">
+                        <div class="card-expanded-drawer">
+                            <div class="drawer-action-row">
+                                <div class="drawer-actions-left">
+                                    <button class="act-btn btn-play-fill"><i class="fa-solid fa-play"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-plus"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-thumbs-up"></i></button>
+                                </div>
+                                <button class="act-btn drawer-chevron-more"><i class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="drawer-metadata-block">
+                                <div class="meta-tag-line"><span class="match-percentage">92% Match</span><span class="maturity-tag">PG-13</span><span class="duration-counter">2h 49m</span><span class="video-spec-badge">Ultra HD</span></div>
+                                <div class="genre-bullet-line">Space &bull; Visual Masterpiece &bull; Drama</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card-shell">
+                        <img class="card-thumbnail" src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=400&q=80" alt="Title Graphic">
+                        <div class="card-expanded-drawer">
+                            <div class="drawer-action-row">
+                                <div class="drawer-actions-left">
+                                    <button class="act-btn btn-play-fill"><i class="fa-solid fa-play"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-plus"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-thumbs-up"></i></button>
+                                </div>
+                                <button class="act-btn drawer-chevron-more"><i class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="drawer-metadata-block">
+                                <div class="meta-tag-line"><span class="match-percentage">89% Match</span><span class="maturity-tag">13+</span><span class="duration-counter">1h 58m</span><span class="video-spec-badge">HD</span></div>
+                                <div class="genre-bullet-line">Slick &bull; High Octane &bull; Thriller</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-control slider-right-ctrl" aria-label="Scroll Right"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <section class="catalog-row">
+            <h2 class="row-header-title">Trending Now</h2>
+            <div class="row-slider-viewport">
+                <button class="slider-control slider-left-ctrl" aria-label="Scroll Left"><i class="fa-solid fa-chevron-left"></i></button>
+                
+                <div class="slider-shelf-track">
+                    <div class="movie-card-shell">
+                        <img class="card-thumbnail" src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=400&q=80" alt="Title Graphic">
+                        <div class="card-expanded-drawer">
+                            <div class="drawer-action-row">
+                                <div class="drawer-actions-left">
+                                    <button class="act-btn btn-play-fill"><i class="fa-solid fa-play"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-plus"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-thumbs-up"></i></button>
+                                </div>
+                                <button class="act-btn drawer-chevron-more"><i class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="drawer-metadata-block">
+                                <div class="meta-tag-line"><span class="match-percentage">96% Match</span><span class="maturity-tag">18+</span><span class="duration-counter">1 Season</span><span class="video-spec-badge">4K</span></div>
+                                <div class="genre-bullet-line">Dark &bull; Psychological &bull; Mystery</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card-shell">
+                        <img class="card-thumbnail" src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=400&q=80" alt="Title Graphic">
+                        <div class="card-expanded-drawer">
+                            <div class="drawer-action-row">
+                                <div class="drawer-actions-left">
+                                    <button class="act-btn btn-play-fill"><i class="fa-solid fa-play"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-plus"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-thumbs-up"></i></button>
+                                </div>
+                                <button class="act-btn drawer-chevron-more"><i class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="drawer-metadata-block">
+                                <div class="meta-tag-line"><span class="match-percentage">94% Match</span><span class="maturity-tag">All</span><span class="duration-counter">Limited Series</span><span class="video-spec-badge">HD</span></div>
+                                <div class="genre-bullet-line">Nature Documentaries &bull; Science</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card-shell">
+                        <img class="card-thumbnail" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80" alt="Title Graphic">
+                        <div class="card-expanded-drawer">
+                            <div class="drawer-action-row">
+                                <div class="drawer-actions-left">
+                                    <button class="act-btn btn-play-fill"><i class="fa-solid fa-play"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-plus"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-thumbs-up"></i></button>
+                                </div>
+                                <button class="act-btn drawer-chevron-more"><i class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="drawer-metadata-block">
+                                <div class="meta-tag-line"><span class="match-percentage">91% Match</span><span class="maturity-tag">13+</span><span class="duration-counter">1h 46m</span><span class="video-spec-badge">HD</span></div>
+                                <div class="genre-bullet-line">Romantic &bull; Emotional Drama</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card-shell">
+                        <img class="card-thumbnail" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=400&q=80" alt="Title Graphic">
+                        <div class="card-expanded-drawer">
+                            <div class="drawer-action-row">
+                                <div class="drawer-actions-left">
+                                    <button class="act-btn btn-play-fill"><i class="fa-solid fa-play"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-plus"></i></button>
+                                    <button class="act-btn"><i class="fa-solid fa-thumbs-up"></i></button>
+                                </div>
+                                <button class="act-btn drawer-chevron-more"><i class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="drawer-metadata-block">
+                                <div class="meta-tag-line"><span class="match-percentage">87% Match</span><span class="maturity-tag">16+</span><span class="duration-counter">2h 02m</span><span class="video-spec-badge">Ultra HD</span></div>
+                                <div class="genre-bullet-line">Gritty &bull; Urban &bull; Investigative Noir</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-control slider-right-ctrl" aria-label="Scroll Right"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <section class="offline-promo-section">
+            <div class="promo-inner-flex">
+                <div class="promo-interactive-media">
+                    <img class="device-frame-backdrop" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=80" alt="Content Backing Banner">
+                    
+                    <div class="status-widget-box">
+                        <div class="widget-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=80&q=80" alt="Mini Thumbnail">
+                        </div>
+                        <div class="widget-label-block">
+                            <h4 class="widget-main-title">Stranger Things</h4>
+                            <span class="widget-status-accent">Downloading...</span>
+                        </div>
+                        <div class="widget-icon-animator">
+                            <i class="fa-solid fa-arrow-down download-bounce-effect"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="promo-typography-block">
+                    <h2>Download your shows to watch offline</h2>
+                    <p>Save your favorites easily and always have something to watch when you are off the network grids.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-accordion-container">
+            <h2 class="section-headline-center">Frequently Asked Questions</h2>
+            <div class="accordion-grouping-vertical">
+                
+                <div class="accordion-block">
+                    <input type="checkbox" id="faq-item-1" class="hidden-accordion-checkbox">
+                    <label for="faq-item-1" class="accordion-tab-header">
+                        <span>What is Netflix?</span>
+                        <i class="fa-solid fa-plus structural-icon"></i>
+                    </label>
+                    <div class="accordion-tab-content">
+                        <p>Netflix is a digital streaming network alternative delivering movies, documentaries, reality, and anime categories directly onto personal media platforms.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-block">
+                    <input type="checkbox" id="faq-item-2" class="hidden-accordion-checkbox">
+                    <label for="faq-item-2" class="accordion-tab-header">
+                        <span>How much does Netflix cost?</span>
+                        <i class="fa-solid fa-plus structural-icon"></i>
+                    </label>
+                    <div class="accordion-tab-content">
+                        <p>Watch Netflix on your mobile computing setup, smart TVs, or media streaming hardware adapters for a clear fixed monthly pricing tier matrix layout baseline.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="app-footer-context">
+        <div class="footer-inner-shell">
+            <p class="service-hotline-string"><a href="#">Questions? Call 000-800-919-1694</a></p>
+            <ul class="footer-navigation-grid">
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Account Area</a></li>
+                <li><a href="#">Media Center</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Privacy Codes</a></li>
+                <li><a href="#">Cookie Choices</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+            <p class="footer-attribution-line">Netflix Clone Interface Project - Built using HTML & CSS</p>
+        </div>
+    </footer>
+
+</body>
+</html>
